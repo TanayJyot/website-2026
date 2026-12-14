@@ -134,6 +134,8 @@
   ],
   "__init__": [
    "cs50m - lecture 2",
+   "csc207 - java practice quizzes",
+   "java oop",
    "lecture 2",
    "lecture 2_1",
    "dataclass",
@@ -149,6 +151,8 @@
   ],
   "abstract class": [
    "csc110 - lectures - week 10 lecture 3",
+   "csc207 - lectures - on abstract class, jcf, interfaces",
+   "csc207 index",
    "on abstract class, jcf, interfaces",
    "week 10 lecture 3"
   ],
@@ -184,6 +188,17 @@
    "csc384 index",
    "term test 2 prep"
   ],
+  "access modifier": [
+   "csc207 - lectures - on packages",
+   "csc207 - lectures - week 2 lecture 1",
+   "csc207 index",
+   "java oop",
+   "package"
+  ],
+  "acceu framework": [
+   "csc207 - lectures - software documentation module",
+   "csc207 index"
+  ],
   "acoustics and phonetics": [
    "natural language processing"
   ],
@@ -202,6 +217,10 @@
    "neural network",
    "forward pass",
    "recurrent neural network"
+  ],
+  "adaptor design pattern": [
+   "csc207 index",
+   "design patterns"
   ],
   "add-1 smoothing": [
    "add-delta smoothing",
@@ -234,6 +253,7 @@
   "aliasing": [
    "6.5, 6.6, 6.7",
    "aliasing while parameter passing",
+   "csc207 - java practice quizzes",
    "object orientation in functions",
    "object",
    "object_1"
@@ -262,6 +282,11 @@
   "alpha-beta pruning": [
    "csc384 index",
    "on move ordering"
+  ],
+  "amortized analysis": [
+   "csc207 - lectures - on abstract class, jcf, interfaces",
+   "csc207 index",
+   "on abstract class, jcf, interfaces"
   ],
   "ancestors of a tree": [
    "back edge"
@@ -299,6 +324,10 @@
    "csc110 - lectures - week 10 lecture 3",
    "week 10 lecture 3"
   ],
+  "appraisal approach to documentation": [
+   "csc207 - lectures - software documentation module",
+   "csc207 index"
+  ],
   "approximation": [
    "csc110 - preparation - week 1 computer science",
    "runtime analysis",
@@ -320,6 +349,7 @@
    "week 1 computer science"
   ],
   "array": [
+   "csc207 - java practice quizzes",
    "dictionaries",
    "dictionaries_1",
    "mitx course - structured types - dictionaries",
@@ -358,6 +388,7 @@
   "attribute": [
    "inheritance",
    "mitx course - knowledge base - len()",
+   "unified modelling language class diagrams",
    "len()"
   ],
   "augmented assignment statements": [
@@ -619,6 +650,7 @@
    "profit"
   ],
   "character": [
+   "csc207 - java practice quizzes",
    "csc236 - lectures - on formal language",
    "inheritance",
    "on formal language",
@@ -638,9 +670,14 @@
    "cs50m - lecture 2",
    "lecture 2",
    "lecture 2_1",
+   "unified modelling language class diagrams",
+   "framework",
    "isinstance()",
    "isinstance()_1",
    "type()"
+  ],
+  "class composition": [
+   "csc207 index"
   ],
   "classification": [
    "natural language processing"
@@ -650,6 +687,9 @@
    "supervised machine learning",
    "labeled data",
    "machine learning workflow"
+  ],
+  "clean architecture": [
+   "csc207 index"
   ],
   "cloning": [
    "6.5, 6.6, 6.7"
@@ -676,6 +716,11 @@
    "1",
    "csc384 index"
   ],
+  "cohesion": [
+   "csc207 - lectures - week 12 lecture 1",
+   "csc207 index",
+   "design patterns"
+  ],
   "commands": [
    "program"
   ],
@@ -684,15 +729,30 @@
    "docstring_1",
    "private instance attribute"
   ],
+  "comparable": [
+   "csc207 - java practice quizzes",
+   "csc207 index"
+  ],
+  "comparator": [
+   "csc207 - java practice quizzes",
+   "csc207 index",
+   "comparable"
+  ],
+  "compiler": [
+   "csc207 - lectures - week 2 lecture 1",
+   "csc207 index"
+  ],
   "complement stats": [
    "pump 2 - sets",
    "sets"
   ],
   "completeness": [
+   "acceu framework",
    "search algorithm"
   ],
   "component": [
    "cs50m - lecture 2",
+   "csc207 - lectures - week 4 lecture 1",
    "lecture 2",
    "lecture 2_1",
    "prop"
@@ -758,7 +818,8 @@
    "data type",
    "data type_1",
    "abstract data type",
-   "abstract data type_1"
+   "abstract data type_1",
+   "polymorphic"
   ],
   "conditional entropy": [
    "entropy",
@@ -777,7 +838,8 @@
   ],
   "conflict": [
    "replika",
-   "smc155 - replika - replika"
+   "smc155 - replika - replika",
+   "version control"
   ],
   "connectivity": [
    "trees(cs)",
@@ -869,6 +931,11 @@
    "heuristic search",
    "linear regression model",
    "linear regression model_1"
+  ],
+  "coupling": [
+   "csc207 - lectures - week 12 lecture 1",
+   "csc207 index",
+   "design patterns"
   ],
   "covariance": [
    "gaussian mixture models",
@@ -972,6 +1039,63 @@
    "csc111 - lectures - week 2 lecture 1",
    "week 2 lecture 1"
   ],
+  "csc207 - ethics module": [
+   "csc207 index"
+  ],
+  "csc207 - java practice quizzes": [
+   "csc207 index"
+  ],
+  "csc207 - lecture notes - w1-lecture_notes": [
+   "csc207 index"
+  ],
+  "csc207 - lecture notes - w2-lecture_notes": [
+   "csc207 index"
+  ],
+  "csc207 - lecture notes - w3-lecture_notes": [
+   "csc207 index"
+  ],
+  "csc207 - lecture notes - w4-lecture_notes": [
+   "csc207 index"
+  ],
+  "csc207 - lecture notes - w5-lecture_notes": [
+   "csc207 index"
+  ],
+  "csc207 - lecture notes - w6-lecture_notes": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - lecture 1": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - on abstract class, jcf, interfaces": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - on exceptions": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - on packages": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - on regex": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - software documentation module": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - week 12 lecture 1": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - week 2 lecture 1": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - week 4 lecture 1": [
+   "csc207 index"
+  ],
+  "csc207 - lectures - week 4 lecture 2": [
+   "csc207 index"
+  ],
+  "csc207 - random": [
+   "csc207 index"
+  ],
   "csc236 - lectures - on formal language": [
    "mitx course - knowledge base - concatenation",
    "mitx course - knowledge base - operators"
@@ -999,6 +1123,7 @@
    "concrete data type_1",
    "object",
    "object_1",
+   "polymorphic",
    "stack frame"
   ],
   "dataclass": [
@@ -1097,6 +1222,9 @@
    "ancestors of a value",
    "cross edge",
    "forward edge"
+  ],
+  "design patterns": [
+   "csc207 index"
   ],
   "dictionaries": [
    "csc110 lecture 1",
@@ -1263,9 +1391,17 @@
    "string operators",
    "value equality"
   ],
+  "equals method": [
+   "csc207 - java practice quizzes",
+   "csc207 index"
+  ],
   "equity": [
    "chapter 11 externalities carbon taxes free riders public goods",
    "eco105 - lectures - chapter 11 externalities carbon taxes free riders public goods"
+  ],
+  "error": [
+   "csc207 - lectures - on exceptions",
+   "csc207 index"
   ],
   "essentialism": [
    "replika",
@@ -1279,6 +1415,9 @@
   ],
   "exception": [
    "csc110 - lectures - week 10 lecture 3",
+   "csc207 - lectures - on exceptions",
+   "csc207 - lectures - on packages",
+   "csc207 index",
    "week 10 lecture 3"
   ],
   "excitatory signal": [
@@ -1338,6 +1477,10 @@
   "f-measure": [
    "classification",
    "information retrieval"
+  ],
+  "facade design pattern": [
+   "csc207 index",
+   "design patterns"
   ],
   "feature": [
    "text classification"
@@ -1406,9 +1549,18 @@
    "range()",
    "range()_1"
   ],
+  "formal approach to documentation": [
+   "csc207 - lectures - software documentation module",
+   "csc207 index"
+  ],
   "formal language": [
    "semantics",
-   "week 1 computer science"
+   "week 1 computer science",
+   "formal approach to documentation"
+  ],
+  "formal review": [
+   "csc207 - lectures - software documentation module",
+   "csc207 index"
   ],
   "forward algorithm": [
    "viterbi algorithm",
@@ -1430,6 +1582,12 @@
    "hidden markov model",
    "hidden markov model_1"
   ],
+  "framework": [
+   "csc207 - lectures - on abstract class, jcf, interfaces",
+   "csc207 index",
+   "on abstract class, jcf, interfaces",
+   "java collections framework"
+  ],
   "free rider": [
    "chapter 11 externalities carbon taxes free riders public goods",
    "eco105 - lectures - chapter 11 externalities carbon taxes free riders public goods",
@@ -1449,6 +1607,7 @@
   ],
   "function call stack": [
    "6.5, 6.6, 6.7",
+   "csc207 - java practice quizzes",
    "javascript",
    "object",
    "object_1",
@@ -1466,9 +1625,11 @@
    "pump 2 - functions(math)"
   ],
   "function specification": [
+   "csc207 - lectures - week 2 lecture 1",
    "functions",
    "functions_1",
-   "mitx course - simple programs - functions"
+   "mitx course - simple programs - functions",
+   "unified modelling language class diagrams"
   ],
   "functions": [
    "10.1, 10.2, 10.3",
@@ -1528,6 +1689,11 @@
   "generic search algorithm with pruning": [
    "3",
    "csc384 index"
+  ],
+  "generics": [
+   "csc207 - lectures - on abstract class, jcf, interfaces",
+   "csc207 index",
+   "on abstract class, jcf, interfaces"
   ],
   "glia": [
    "myelin sheath"
@@ -1590,6 +1756,12 @@
   "harold innis": [
    "cdn221 - lectures - week 1",
    "week 1"
+  ],
+  "hash set": [
+   "csc207 - lectures - on abstract class, jcf, interfaces",
+   "csc207 - lectures - week 4 lecture 1",
+   "csc207 index",
+   "on abstract class, jcf, interfaces"
   ],
   "hash tables": [
    "csc110 - lectures - week 9 lecture 3",
@@ -1668,6 +1840,10 @@
    "9.6, 9.7, 9.8, 9.9",
    "9.6, 9.7, 9.8, 9.9_1",
    "csc110 - csc110 lecture notes - 9.6, 9.7, 9.8, 9.9"
+  ],
+  "hybrid translation": [
+   "csc207 - lectures - week 2 lecture 1",
+   "csc207 index"
   ],
   "hyperparameter tuning": [
    "machine learning workflow"
@@ -1795,6 +1971,8 @@
   ],
   "inheritance": [
    "csc110 - lectures - week 10 lecture 3",
+   "csc207 - lectures - week 12 lecture 1",
+   "java oop",
    "mitx course - knowledge base - expression",
    "week 10 lecture 3",
    "expression",
@@ -1803,6 +1981,10 @@
   "inhibitory signal": [
    "excitatory signal",
    "neural communication"
+  ],
+  "inner class": [
+   "csc207 - lectures - on exceptions",
+   "csc207 index"
   ],
   "input()": [
    "core elements of programs",
@@ -1823,17 +2005,23 @@
   "integers": [
    "numbers and number sets 1",
    "types of numbers",
-   "week 1 computer science"
+   "week 1 computer science",
+   "variable declaration"
   ],
   "interface": [
    "10.1, 10.2, 10.3",
    "application programming interface",
+   "csc207 - lectures - on abstract class, jcf, interfaces",
+   "csc207 - lectures - week 4 lecture 2",
+   "csc207 index",
+   "clean architecture",
    "mitx course - knowledge base - module",
    "on abstract class, jcf, interfaces",
    "dataclass",
    "default access modifier",
    "isinstance()",
    "isinstance()_1",
+   "java collections framework",
    "module",
    "private instance attribute"
   ],
@@ -1898,6 +2086,19 @@
    "3",
    "csc384 index",
    "move ordering"
+  ],
+  "java architecture": [
+   "csc207 - lectures - week 2 lecture 1",
+   "csc207 index"
+  ],
+  "java collections framework": [
+   "csc207 - lectures - on abstract class, jcf, interfaces",
+   "csc207 - lectures - week 4 lecture 1",
+   "csc207 index",
+   "on abstract class, jcf, interfaces"
+  ],
+  "java oop": [
+   "csc207 index"
   ],
   "javascript": [
    "== operator",
@@ -2041,6 +2242,7 @@
    "csc111 - lectures - week 2 lecture 1",
    "week 2 lecture 1",
    "abstract class",
+   "hash set",
    "list adt"
   ],
   "list": [
@@ -2049,6 +2251,7 @@
    "array_1",
    "linked list",
    "list adt",
+   "polymorphic",
    "stack",
    "stack_1"
   ],
@@ -2293,6 +2496,10 @@
    "gradient descent",
    "gradient descent_1"
   ],
+  "medical model of disability": [
+   "csc207 - ethics module",
+   "csc207 index"
+  ],
   "mel-frequency spectral coefficients": [
    "source-filter model"
   ],
@@ -2310,6 +2517,7 @@
    "inheritance",
    "lecture 2",
    "lecture 2_1",
+   "unified modelling language class diagrams",
    "__init__",
    "component",
    "object superclass"
@@ -2325,9 +2533,11 @@
   "mitx course - abstraction": [
    "arrive ready to computer science - notes - arc introduction to computational thinking",
    "csc110 - csc110 lecture notes - 10.4, 10.5",
+   "csc207 - lectures - week 12 lecture 1",
    "mitx course - knowledge base - unit testing",
    "mitx course - simple programs - functions",
-   "pump 2 - knowledge base - set builder notation"
+   "pump 2 - knowledge base - set builder notation",
+   "unified modelling language class diagrams"
   ],
   "mitx course - knowledge base - abs()": [
    "mitx course - python basics - core elements of programs"
@@ -2336,6 +2546,8 @@
    "mitx course - python basics - core elements of programs"
   ],
   "mitx course - knowledge base - casting": [
+   "csc207 - java practice quizzes",
+   "java oop",
    "mitx course - python basics - introduction to python"
   ],
   "mitx course - knowledge base - close()": [
@@ -2407,6 +2619,7 @@
   ],
   "mitx course - knowledge base - immutable": [
    "csc110 - csc110 lecture notes - 6.1, 6.2, 6.3",
+   "csc207 - lectures - week 4 lecture 2",
    "mitx course - simple programs - simple algorithms",
    "mitx course - structured types - dictionaries",
    "mitx course - structured types - tuples and lists"
@@ -2426,11 +2639,18 @@
    "csc111 - lectures - week 1 lecture 1",
    "mitx course - python basics - core elements of programs"
   ],
+  "mitx course - knowledge base - integration testing": [
+   "csc207 - lectures - week 12 lecture 1",
+   "csc207 index",
+   "mitx course - knowledge base - testing"
+  ],
   "mitx course - knowledge base - interpreter": [
    "csc110 - preparation - week 1 computer science",
    "csc111 - csc111 lecture notes - 16.1, 16.2, 16.3, 16.4",
+   "csc207 - lectures - week 2 lecture 1",
    "mitx course - knowledge base - expression",
-   "mitx course - knowledge base - stored program computer"
+   "mitx course - knowledge base - stored program computer",
+   "virtual machine architecture"
   ],
   "mitx course - knowledge base - join for list to string": [
    "mitx course - structured types - tuples and lists"
@@ -2565,6 +2785,13 @@
    "mitx course - knowledge base - semantics",
    "mitx course - python basics - introduction to python",
    "natural language processing"
+  ],
+  "mitx course - knowledge base - testing": [
+   "csc207 index"
+  ],
+  "mitx course - knowledge base - unit testing": [
+   "csc207 - lectures - week 4 lecture 2",
+   "mitx course - knowledge base - testing"
   ],
   "mitx course - knowledge base - values method": [
    "mitx course - structured types - dictionaries"
@@ -2804,6 +3031,7 @@
    "softmax activation"
   ],
   "noun": [
+   "unified modelling language class diagrams",
    "text classification"
   ],
   "np.shape": [
@@ -2837,7 +3065,8 @@
    "first class function",
    "isinstance()",
    "isinstance()_1",
-   "javascript"
+   "javascript",
+   "variable declaration"
   ],
   "object mutation": [
    "6.1, 6.2, 6.3",
@@ -2858,6 +3087,8 @@
    "stack frame"
   ],
   "object oriented programming": [
+   "csc207 - lectures - week 2 lecture 1",
+   "csc207 index",
    "object orientation in functions",
    "dataclass",
    "function call stack"
@@ -2865,6 +3096,7 @@
   "object superclass": [
    "csc110 - lectures - week 10 lecture 3",
    "inheritance",
+   "java oop",
    "week 10 lecture 3",
    "arrow notation",
    "immediately invoked function expression"
@@ -2956,8 +3188,17 @@
   "overflow prevention": [
    "softmax activation"
   ],
+  "overloading": [
+   "csc207 - java practice quizzes",
+   "csc207 index"
+  ],
   "p-value": [
    "null hypothesis"
+  ],
+  "package": [
+   "csc207 - lectures - on packages",
+   "csc207 index",
+   "protected instance attribute"
   ],
   "paolo granata": [
    "replika",
@@ -3051,6 +3292,10 @@
   "polarization": [
    "resting potential"
   ],
+  "polymorphic": [
+   "csc207 - lectures - week 12 lecture 1",
+   "csc207 index"
+  ],
   "polynomial regression": [
    "regression model"
   ],
@@ -3104,9 +3349,15 @@
   "primitive": [
    "== operator",
    "aliasing",
+   "csc207 - java practice quizzes",
+   "equals method",
    "javascript",
    "object",
    "object_1"
+  ],
+  "principles of universal design": [
+   "csc207 - ethics module",
+   "csc207 index"
   ],
   "print()": [
    "16.1, 16.2, 16.3, 16.4",
@@ -3120,6 +3371,8 @@
    "10.4, 10.5",
    "10.4, 10.5_1",
    "csc110 - csc110 lecture notes - 10.4, 10.5",
+   "access modifier",
+   "package",
    "stack",
    "stack_1"
   ],
@@ -3156,6 +3409,11 @@
   ],
   "proper subset": [
    "sets"
+  ],
+  "protected instance attribute": [
+   "csc207 - lectures - on packages",
+   "csc207 index",
+   "access modifier"
   ],
   "psychological safety": [
    "replika",
@@ -3361,6 +3619,10 @@
   "reinforcement learning with human feedback": [
    "transformer"
   ],
+  "relational equality or democratic equality": [
+   "csc207 - ethics module",
+   "csc207 index"
+  ],
   "relative frequency": [
    "corpora",
    "maximum likelihood estimation",
@@ -3408,6 +3670,7 @@
   ],
   "runtime analysis": [
    "9.4, 9.5",
+   "amortized analysis",
    "csc110 - csc110 lecture notes - 9.4, 9.5",
    "csc110 - lectures - week 8 lecture 3",
    "indexing",
@@ -3522,11 +3785,16 @@
   "scopes": [
    "cs50m - lecture 1",
    "csc110 lecture 4",
+   "csc207 - lectures - week 4 lecture 1",
    "functions",
    "functions_1",
    "lecture 1",
    "mitx course - simple programs - functions",
    "closure"
+  ],
+  "screaming architecture": [
+   "csc207 - lectures - on packages",
+   "csc207 index"
   ],
   "search algorithm": [
    "3",
@@ -3620,6 +3888,14 @@
    "week 9 lecture 3",
    "week 9 lecture 3_1"
   ],
+  "shadowing": [
+   "csc207 index",
+   "java oop"
+  ],
+  "shallow copy": [
+   "csc207 - java practice quizzes",
+   "csc207 index"
+  ],
   "shannon’s method": [
    "language models"
   ],
@@ -3671,6 +3947,10 @@
   "smc155 lec01": [
    "visionary thinkers geoffrey hinton"
   ],
+  "social model of disability": [
+   "csc207 - ethics module",
+   "csc207 index"
+  ],
   "softmax activation": [
    "neural network",
    "naive bayes",
@@ -3680,6 +3960,13 @@
   ],
   "softplus": [
    "rectified linear unit activation function"
+  ],
+  "software development life cycle": [
+   "csc207 - lectures - lecture 1",
+   "csc207 index"
+  ],
+  "solid design principles": [
+   "csc207 index"
   ],
   "sort list": [
    "tuples and lists",
@@ -3764,12 +4051,23 @@
    "csc110 lecture 1_1",
    "csc111 - csc111 lecture notes - 16.1, 16.2, 16.3, 16.4",
    "if statements",
-   "if statements_1"
+   "if statements_1",
+   "polymorphic"
   ],
   "static method": [
    "cs50m - lecture 2",
+   "csc207 - java practice quizzes",
    "lecture 2",
    "lecture 2_1"
+  ],
+  "static nested class": [
+   "csc207 - lectures - on exceptions",
+   "csc207 index"
+  ],
+  "static variable": [
+   "csc207 - java practice quizzes",
+   "csc207 index",
+   "shadowing"
   ],
   "statistical language modelling": [
    "language modelling"
@@ -3800,11 +4098,17 @@
   ],
   "string": [
    "csc110 - preparation - week 1 computer science",
+   "csc207 - java practice quizzes",
    "csc236 - lectures - on formal language",
    "language",
    "on formal language",
+   "stringbuilder",
    "week 1 computer science",
    "primitive"
+  ],
+  "string interning": [
+   "csc207 - java practice quizzes",
+   "csc207 index"
   ],
   "string literal": [
    "string"
@@ -3812,6 +4116,15 @@
   "string operators": [
    "csc110 - preparation - week 1 computer science",
    "week 1 computer science"
+  ],
+  "string pool": [
+   "csc207 - java practice quizzes",
+   "csc207 index",
+   "string interning"
+  ],
+  "stringbuilder": [
+   "csc207 - java practice quizzes",
+   "csc207 index"
   ],
   "strlen": [
    "string"
@@ -3884,6 +4197,10 @@
    "machine learning workflow",
    "semi-supervised learning"
   ],
+  "swing": [
+   "csc207 - lectures - week 4 lecture 1",
+   "csc207 index"
+  ],
   "symbolical thinking": [
    "smc155 - smc155 lec01",
    "smc155 lec01"
@@ -3934,8 +4251,15 @@
    "action potential",
    "neuron"
   ],
+  "test driven development": [
+   "csc207 - lectures - week 4 lecture 2",
+   "csc207 index"
+  ],
   "test suite": [
    "csc110 lecture 4"
+  ],
+  "testing in clean architecture": [
+   "csc207 index"
   ],
   "testing mutations of a function": [
    "6.5, 6.6, 6.7"
@@ -3997,6 +4321,11 @@
    "cs50m - lecture 2",
    "lecture 2",
    "lecture 2_1"
+  ],
+  "throwable hierarchy": [
+   "csc207 - lectures - week 12 lecture 1",
+   "csc207 index",
+   "exception"
   ],
   "time complexity": [
    "search algorithm"
@@ -4104,11 +4433,15 @@
    "csc110 - preparation - week 1 computer science",
    "lecture 1",
    "week 1 computer science",
-   "week 10 lecture 3"
+   "week 10 lecture 3",
+   "variable declaration"
   ],
   "types of numbers": [
    "numbers and number sets 1",
    "sets"
+  ],
+  "typing.iterable": [
+   "csc207 - lectures - week 4 lecture 1"
   ],
   "typology": [
    "machine translation"
@@ -4116,6 +4449,10 @@
   "unfair advantage": [
    "introduction to python",
    "mitx course - python basics - introduction to python"
+  ],
+  "unified modelling language class diagrams": [
+   "csc207 - lectures - week 2 lecture 1",
+   "csc207 index"
   ],
   "uniform distribution": [
    "skip grams with negative sampling"
@@ -4144,6 +4481,10 @@
   "usage of equality operators": [
    "6.5, 6.6, 6.7"
   ],
+  "use case": [
+   "csc207 index",
+   "clean architecture"
+  ],
   "value based memory model": [
    "6.4, 7.1",
    "csc110 - csc110 lecture notes - 6.4, 7.1",
@@ -4170,7 +4511,12 @@
    "week 1 computer science",
    "parameter",
    "parameter_1",
+   "variable declaration",
    "variable scope"
+  ],
+  "variable declaration": [
+   "csc207 - java practice quizzes",
+   "csc207 index"
   ],
   "variable environment": [
    "mitx course - knowledge base - variable",
@@ -4210,12 +4556,24 @@
    "linear regression model",
    "linear regression model_1"
   ],
+  "version control": [
+   "csc207 index"
+  ],
   "vertex": [
    "trees(cs)",
    "trees(cs)_1",
    "edge",
    "graph",
    "neighbour"
+  ],
+  "view based approach to documentation": [
+   "csc207 - lectures - software documentation module",
+   "csc207 index"
+  ],
+  "virtual machine architecture": [
+   "csc207 - lectures - week 2 lecture 1",
+   "csc207 index",
+   "java architecture"
   ],
   "visionary thinkers geoffrey hinton": [
    "arrive ready to computer science - knowledge base - formal language",
@@ -4248,6 +4606,7 @@
   ],
   "week 10 lecture 3": [
    "abstract method",
+   "polymorphic",
    "type()"
   ],
   "week 12 lecture 1": [
