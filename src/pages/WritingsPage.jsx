@@ -21,6 +21,13 @@ const COURSE_NOTES = [
     tags: ['AI', 'Search', 'CSP', 'Machine Learning'],
     date: '2026',
   },
+  {
+    id: 'CSC207 Index',
+    title: 'CSC207 — Software Design',
+    description: 'Course notes covering Java and object-oriented programming, SOLID principles, Clean Architecture, design patterns, testing, and software documentation.',
+    tags: ['Java', 'OOP', 'Clean Architecture', 'Design Patterns'],
+    date: '2024',
+  },
 ];
 
 const SECTIONS = [
