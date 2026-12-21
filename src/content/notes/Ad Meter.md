@@ -1,0 +1,2 @@
+- by USA Today AD Meter
+- measures how much users like a commercial product 

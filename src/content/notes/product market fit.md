@@ -1,0 +1,3 @@
+- be in a good market with a product that can satisfy the market 
+- problem -> solution 
+- know that you are doing well when customers are banging at your door 

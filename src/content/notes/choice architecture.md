@@ -1,0 +1,7 @@
+- how customers perceive to make decisions based on how the information is presented to them 
+	- assuming large packages are cheaper per unit 
+	- 400 fare with 200 in fees vs 600 fare 
+- means to do this
+	- shrinkflation 
+	- unbundling (the practice of separating a combined product, service or price into individual parts that are offered or charged for separately)
+	- .99 pricing 

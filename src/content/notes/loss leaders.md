@@ -1,0 +1,4 @@
+- You sell items below what they cost you to drive traffic.
+- For example
+	- for Costco, this would be like the chicken burger and $1.5 hot dogs,
+	- Walmart that might be discounted books, for example.

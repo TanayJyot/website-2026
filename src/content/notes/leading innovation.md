@@ -1,0 +1,2 @@
+- customer pulled innovation where you respond by fulfilling the demand for a niche that the customers are signalling for 
+- small fast bets that scale later

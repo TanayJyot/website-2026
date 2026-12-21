@@ -1,0 +1,2 @@
+- Measures whether a given ad leads to more sales 
+- Uses Attention, Distinction, Positioning, Linkage, Amplification, Net Equity

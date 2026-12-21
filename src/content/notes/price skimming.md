@@ -1,0 +1,2 @@
+- launch at high price to get customers that are willing to pay that premium price then lower over time 
+- consumers can see this and can wait for the price to drop to buy 

@@ -1,0 +1,2 @@
+- There's a difference between something being free versus something being even a little bit paid
+- For example, when Excel comes bundled in Office, it makes a huge difference versus paying even a little bit for Lotus 1-2-3

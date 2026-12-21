@@ -1,0 +1,2 @@
+- people are persuaded by those they see as credible or admire 
+- start with the target market and choose the influencer

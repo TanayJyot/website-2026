@@ -1,0 +1,3 @@
+- competitor pushed innovation where you have to survive
+- innovate protect your market share
+- includes larger investments to prevent the big firms from losing a chunk of their share
