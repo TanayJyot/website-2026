@@ -1,0 +1,1 @@
+ - only rational for the information you can dig in the limited scope of time you are working with rather than always trying to gain complete information 

@@ -28,6 +28,13 @@ const COURSE_NOTES = [
     tags: ['Java', 'OOP', 'Clean Architecture', 'Design Patterns'],
     date: '2024',
   },
+  {
+    id: 'MGT250',
+    title: 'MGT250 — Marketing',
+    description: 'Course notes covering customer focus, segmentation and positioning, the 4 Ps, pricing strategy, advertising models, and brand loyalty.',
+    tags: ['Marketing', 'Pricing', 'Branding', 'Strategy'],
+    date: '2026',
+  },
 ];
 
 const SECTIONS = [

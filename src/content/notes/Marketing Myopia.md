@@ -1,0 +1,1 @@
+- know what business you are *really* in vs knowing what business you think you are in 

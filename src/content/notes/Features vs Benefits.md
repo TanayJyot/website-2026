@@ -1,0 +1,2 @@
+- Feature is what something is and benefit is what it does for the customer 
+- people buy benefits so lead with the outcome rather than the spreadsheet

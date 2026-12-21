@@ -1,0 +1,2 @@
+- allows us to give an image to the product so that the target customers know that this is their product and are ready to be in a position to use it
+- establishing trust, authenticity and [[unique value proposition]]

@@ -59,10 +59,19 @@
   "3 october": [
    "csc384 index"
   ],
+  "3rd degree price discrimination": [
+   "mgt250"
+  ],
+  "4 ps of marketing": [
+   "mgt250"
+  ],
   "4.1, 4.2": [
    "convention of functions in single variable calculus",
    "functions(math)",
    "inverse functions"
+  ],
+  "5 laws of category dominance": [
+   "mgt250"
   ],
   "6.1, 6.2, 6.3": [
    "mutability",
@@ -218,6 +227,12 @@
    "forward pass",
    "recurrent neural network"
   ],
+  "ad meter": [
+   "mgt250"
+  ],
+  "ad plan": [
+   "mgt250"
+  ],
   "adaptor design pattern": [
    "csc207 index",
    "design patterns"
@@ -241,6 +256,12 @@
   ],
   "agreement": [
    "text classification"
+  ],
+  "aida model": [
+   "mgt250"
+  ],
+  "airlines": [
+   "mgt250"
   ],
   "algorithm": [
    "arc introduction to computational thinking",
@@ -549,8 +570,14 @@
   "bm 25": [
    "information retrieval"
   ],
+  "borrowed credibility": [
+   "mgt250"
+  ],
   "bottom-up parsing": [
    "parsing"
+  ],
+  "bounded rationality": [
+   "mgt250"
   ],
   "brain": [
    "central nervous system"
@@ -646,6 +673,7 @@
    "profit"
   ],
   "chapter 9 how businesses price and profit": [
+   "price discrimination",
    "inefficient market outcome",
    "profit"
   ],
@@ -662,6 +690,9 @@
    "descendants of a value",
    "descendants of a value_1",
    "parent of a value"
+  ],
+  "choice architecture": [
+   "mgt250"
   ],
   "chunking": [
    "rag"
@@ -1177,6 +1208,9 @@
   "default access modifier": [
    "interface"
   ],
+  "defending innovation": [
+   "mgt250"
+  ],
   "degree": [
    "graph"
   ],
@@ -1339,6 +1373,9 @@
    "graph",
    "vertex"
   ],
+  "effective persuasion model": [
+   "mgt250"
+  ],
   "efficient market outcome": [
    "deadweight loss",
    "emissions tax",
@@ -1347,6 +1384,11 @@
   "efficient pollution": [
    "chapter 11 externalities carbon taxes free riders public goods",
    "eco105 - lectures - chapter 11 externalities carbon taxes free riders public goods"
+  ],
+  "elasticity": [
+   "3rd degree price discrimination",
+   "deadweight loss",
+   "mgt250"
   ],
   "emissions tax": [
    "chapter 11 externalities carbon taxes free riders public goods",
@@ -1495,6 +1537,9 @@
    "gradient descent",
    "gradient descent_1"
   ],
+  "features vs benefits": [
+   "mgt250"
+  ],
   "feed forward layer": [
    "residual connections",
    "transformer"
@@ -1587,6 +1632,9 @@
    "csc207 index",
    "on abstract class, jcf, interfaces",
    "java collections framework"
+  ],
+  "franchising": [
+   "mgt250"
   ],
   "free rider": [
    "chapter 11 externalities carbon taxes free riders public goods",
@@ -2173,6 +2221,9 @@
    "residual connections",
    "transformer"
   ],
+  "leading innovation": [
+   "mgt250"
+  ],
   "leaf of a tree": [
    "trees(cs)",
    "trees(cs)_1",
@@ -2343,6 +2394,9 @@
   "loss calculation in nn": [
    "neural network"
   ],
+  "loss leaders": [
+   "mgt250"
+  ],
   "lower bound": [
    "9.3",
    "9.4, 9.5",
@@ -2430,6 +2484,9 @@
   "market failure": [
    "chapter 11 externalities carbon taxes free riders public goods",
    "eco105 - lectures - chapter 11 externalities carbon taxes free riders public goods"
+  ],
+  "marketing myopia": [
+   "mgt250"
   ],
   "markov assumptions": [
    "hidden markov model",
@@ -2976,6 +3033,9 @@
   "neighbour": [
    "degree"
   ],
+  "net promoter score": [
+   "mgt250"
+  ],
   "neural communication": [
    "neuron"
   ],
@@ -3005,6 +3065,12 @@
    "__init__",
    "class",
    "class_1"
+  ],
+  "niche marketing": [
+   "mgt250"
+  ],
+  "nike": [
+   "mgt250"
   ],
   "node": [
    "csc111 - lectures - week 2 lecture 1",
@@ -3251,6 +3317,9 @@
    "arrive ready to computer science - notes - arc introduction to computational thinking",
    "visionary thinkers geoffrey hinton"
   ],
+  "penetration pricing": [
+   "mgt250"
+  ],
   "perplexity": [
    "entropy",
    "entropy_1"
@@ -3306,6 +3375,9 @@
    "residual connections",
    "transformer"
   ],
+  "positioning": [
+   "mgt250"
+  ],
   "positive externalities": [
    "chapter 11 externalities carbon taxes free riders public goods",
    "eco105 - lectures - chapter 11 externalities carbon taxes free riders public goods",
@@ -3314,6 +3386,9 @@
   ],
   "postcondition": [
    "function specification"
+  ],
+  "power of free": [
+   "mgt250"
   ],
   "power set": [
    "length"
@@ -3344,7 +3419,17 @@
    "efficient market outcome",
    "emissions tax",
    "equity",
+   "mgt250",
+   "price discrimination",
    "cap and trade system"
+  ],
+  "price discrimination": [
+   "chapter 9 how businesses price and profit",
+   "eco105 - lectures - chapter 9 how businesses price and profit",
+   "mgt250"
+  ],
+  "price skimming": [
+   "mgt250"
   ],
   "primitive": [
    "== operator",
@@ -3379,6 +3464,9 @@
   "probability function": [
    "conditional probability"
   ],
+  "product market fit": [
+   "mgt250"
+  ],
   "product quantization": [
    "indexing_1",
    "mitx course - knowledge base - indexing"
@@ -3390,6 +3478,7 @@
    "eco105 - lectures - chapter 7 opportunity costs, economic profits and losses",
    "eco105 - lectures - chapter 9 how businesses price and profit",
    "mgt100 - book - 1 changing face of business",
+   "price discrimination",
    "public good",
    "public good_1"
   ],
@@ -4043,6 +4132,9 @@
   "staples thesis": [
    "cdn221 - lectures - week 1",
    "week 1"
+  ],
+  "starbucks": [
+   "mgt250"
   ],
   "statement": [
    "16.1, 16.2, 16.3, 16.4",

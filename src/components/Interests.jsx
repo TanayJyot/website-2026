@@ -11,7 +11,7 @@ export default function Interests() {
           <div className="glass-card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center' }}>
             <h3 style={{ fontSize: '1.4rem', marginBottom: '1rem' }}>Writings</h3>
             <p style={{ marginBottom: '2rem' }}>
-              Essays, short pieces and pages from my journal, plus my notes from CSC401 (Natural Language Processing), CSC384 (Intro to AI) and CSC207 (Software Design).
+              Essays, short pieces and pages from my journal, plus my notes from CSC401 (Natural Language Processing), CSC384 (Intro to AI), CSC207 (Software Design) and MGT250 (Marketing).
             </p>
             <Link to="/blog" className="btn-secondary btn-touch">Read My Writings</Link>
           </div>

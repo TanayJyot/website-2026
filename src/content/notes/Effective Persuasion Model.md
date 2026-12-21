@@ -1,0 +1,5 @@
+- begin with a clear goal, understand the audience's mindset and tailor the message to it
+- applied to 
+	- amex's shifting campaigns 
+	- Gillette reframing their stuff 
+	- selecting which influencer 

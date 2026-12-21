@@ -1,0 +1,1 @@
+- start low to get people to try your product and win market share quickly so that you can undercut established competition

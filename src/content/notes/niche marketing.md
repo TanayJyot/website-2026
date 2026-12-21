@@ -1,0 +1,1 @@
+- niche marketing for companies like Hoka and Starbucks allowed them to justify a higher price for their products 

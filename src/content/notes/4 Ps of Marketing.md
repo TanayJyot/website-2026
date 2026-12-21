@@ -1,0 +1,5 @@
+ - Product 
+	 - having a high quality product was the foundation for everything else to be built on top of 
+ - Price 
+ - Place 
+ - Promotion
